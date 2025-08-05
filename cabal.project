@@ -14,6 +14,8 @@ allow-newer:   *:containers
 allow-newer:   *:ghc
 allow-newer:   *:ghc-prim
 allow-newer:   *:ghc-bignum
+allow-newer:   *:base
+allow-newer:   *:template-haskell
 
 package effectful
     ghc-options: -ddump-simpl -ddump-stg-final
