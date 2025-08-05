@@ -9,3 +9,12 @@ allow-newer: cleff:*
            , freer-simple:*
            , fused-effects:*
            , polysemy:*
+
+allow-newer:   *:containers
+allow-newer:   *:ghc
+allow-newer:   *:ghc-prim
+allow-newer:   *:ghc-bignum
+
+package effectful
+    ghc-options: -ddump-simpl -ddump-stg-final
+    ghc-options: -fproc-alignment=64
